@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FilmZone</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- INTRO -->
+<div id="intro">
+    <div class="logo">🎬 FilmZone</div>
+    <audio id="introSound" src="sounds/video.mp3"></audio>
+</div>
+
+<!-- LOADING INTRO -->
+<div id="intro">
+    <div class="logo">🎬 av4nd.kurdi</div>
+</div>
+
+<!-- FULLSCREEN CINEMA MODE -->
+<div id="cinema">
+    <span class="close" onclick="closeCinema()">✖</span>
+    <video id="cinemaVideo" controls></video>
+</div>
+
+<!-- BACKGROUND IMAGE -->
+<div class="bg"></div>
+
+<header class="hero">
+    <h1>🎬 Ava4nd.Kurdi</h1>
+    <p>فلمێ خویێ دلخواز هەلبژێرە </p>
+</header>
+
+<section class="movies">
+<div class="movie-container">
+
+<div class="movie-card" onclick="openVideo ('game.mp4')">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.G38DzbbfYASNYOWUIwyIHQHaEO?rs=1&pid=ImgDetMain&o=7&rm=3">
+    <div class="overlay">
+        <h3>Game of Thrones</h3>
+        <span>▶ تەماشەکرن</span>
+    </div>
+</div>
+
+<div class="movie-card" onclick="openVideo ('catch.mp4')">
+    <img src="https://images.static-bluray.com/movies/covers/320459_front.jpg">
+    <div class="overlay">
+        <h3>Catch Me If You Can</h3>
+        <span>▶ Watch</span>
+    </div>
+</div>
+
+<div class="movie-card" onclick="openVideo('maze.mp4')">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.rmIv5BEu-gJf8HMaTsMZlAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3">
+    <div class="overlay">
+        <h3>The Maze Runner</h3>
+        <span>▶ Watch</span>
+    </div>
+</div>
+
+<div class="movie-card" onclick="openVideo('prison.mp4')">
+    <img src="https://wallpapercat.com/w/full/6/e/f/1854543-3840x2160-desktop-4k-prison-break-tv-series-background-image.jpg">
+    <div class="overlay">
+        <h3>Prison Break</h3>
+        <span>▶ Watch</span>
+    </div>
+</div>
+
+</div>
+</section>
+
+<section class="social">
+    <a href="https://www.instagram.com/av4nd.kurdi?igsh=MWczMGRubDQ5OWRzcw%3D%3D&utm_source=qr"><i class="fab fa-instagram"></i></a>
+    <a href="https://t.me/av4ndkurdi"><i class="fab fa-telegram"></i></a>
+    <a href="https://wa.me/9647511132621"><i class="fab fa-whatsapp"></i></a>
+</section>
+
+<!-- VIDEO MODAL -->
+<div id="videoModal">
+    <span class="close" onclick="closeVideo()">✖</span>
+    <video id="videoPlayer" controls></video>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
